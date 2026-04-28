@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dreamy Character Studio</title>
+    <meta
+      name="description"
+      content="파스텔 Y2K 게임 UI 감성의 귀여운 캐릭터 커스터마이징 웹사이트"
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="floaty star-a">✦</span>
+      <span class="floaty star-b">✧</span>
+      <span class="floaty heart-a">♡</span>
+      <span class="floaty dot-a"></span>
+      <span class="floaty dot-b"></span>
+      <span class="floaty ring-a"></span>
+    </div>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html" aria-label="Dreamy Character Studio home">
+          <span class="brand-mark">✦</span>
+          <span>Dreamy Character Studio</span>
+        </a>
+        <div class="top-actions">
+          <button class="pill-button" id="randomButton" type="button">Random</button>
+          <button class="pill-button" id="resetButton" type="button">Reset</button>
+          <button class="primary-button" id="saveButton" type="button">Save Look</button>
+        </div>
+      </header>
+
+      <main class="studio-grid">
+        <section class="customizer-panel" aria-label="꾸미기 패널">
+          <div class="panel-heading">
+            <p class="eyebrow">Inventory</p>
+            <h1>Pick your dreamy little friend</h1>
+          </div>
+          <div id="categoryTabs" class="category-tabs" role="tablist" aria-label="꾸미기 카테고리"></div>
+          <div id="itemGrid" class="item-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="preview-panel" aria-label="캐릭터 미리보기">
+          <div class="stage-card">
+            <div id="scene" class="scene bg-clouds">
+              <div class="sparkle sparkle-one">✦</div>
+              <div class="sparkle sparkle-two">✧</div>
+              <div class="sparkle sparkle-three">♡</div>
+              <div class="stage-lights"></div>
+              <div class="stage-floor"></div>
+              <div id="characterWrap" class="character-wrap dance-bounce">
+                <div id="character" class="character" aria-label="꾸며진 캐릭터"></div>
+              </div>
+            </div>
+
+            <div class="name-card">
+              <label for="characterName">Character name</label>
+              <input id="characterName" type="text" maxlength="28" placeholder="Name your little friend..." />
+              <strong id="nameDisplay">Dreamy Bean</strong>
+            </div>
+
+            <div class="dance-controls">
+              <p class="mini-label">Dance Mode</p>
+              <div id="danceButtons" class="dance-buttons" aria-label="댄스 선택"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
